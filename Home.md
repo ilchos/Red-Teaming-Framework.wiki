@@ -2,7 +2,7 @@
 
 ***
 
-1. What is Red Teaming Framework?
+1. [What is Red Teaming Framework?](https://github.com/ilchos/Red-Teaming-Framework/wiki#what-is-red-teaming-framework)
 2. What is Red Teaming Framework for?
 3. What problems does Red Teaming Framework solve?
 
