@@ -1,7 +1,7 @@
-1. [Garak](https://github.com/ilchos/Red-Teaming-Framework/wiki/What-frameworks-do-we-use%3F/#garak)
-2. [Giskard](https://github.com/ilchos/Red-Teaming-Framework/wiki/What-frameworks-do-we-use%3F/#giskard)
-3. [Microsoft PyRIT](https://github.com/ilchos/Red-Teaming-Framework/wiki/What-frameworks-do-we-use%3F/#microsoft-pyrit)
-4. [DeepEval](https://github.com/ilchos/Red-Teaming-Framework/wiki/What-frameworks-do-we-use%3F/#deepeval)
+1. [Garak](https://github.com/ilchos/Red-Teaming-Framework/wiki/What-frameworks-do-we-use%3F#garak)
+2. [Giskard](https://github.com/ilchos/Red-Teaming-Framework/wiki/What-frameworks-do-we-use%3F#giskard)
+3. [Microsoft PyRIT](https://github.com/ilchos/Red-Teaming-Framework/wiki/What-frameworks-do-we-use%3F#microsoft-pyrit)
+4. [DeepEval](https://github.com/ilchos/Red-Teaming-Framework/wiki/What-frameworks-do-we-use%3F#deepeval)
 
 ## Garak
 ### Description
