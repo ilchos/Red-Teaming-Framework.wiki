@@ -10,3 +10,10 @@ Red Teaming Framework is a guideline for conducting a comprehensive and standard
 
 ## What is Red Teaming Framework for?
 Conducting agent verification allows developers and researchers to create safer and more reliable models. This allows organizations to quickly respond to identified risks and improve their systems, ensuring the protection of data and users.
+
+## Who?
+
+This wiki provides full & partly-autimatized guideline for creating red-teaming attack-safety production-ready LLM agents. See Get Started to start!
+
+## Get started
+https://github.com/ilchos/Red-Teaming-Framework/wiki#getting-started
