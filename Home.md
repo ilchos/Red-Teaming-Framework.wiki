@@ -11,7 +11,7 @@ Red Teaming Framework is a guideline for conducting a comprehensive and standard
 
 This wiki provides full & partly-autimatized guideline for creating red-teaming attack-safety production-ready LLM agents. See Get Started to start!
 
-## Get started
+## Getting started
 
 Follow this [link](https://github.com/ilchos/Red-Teaming-Framework/blob/master/benching/benchmark_outs.ipynb) to access a step-by-step guide on how to check your AI agent.
 
