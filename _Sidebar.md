@@ -1,6 +1,6 @@
 ### **Introduction**
 * [Home](https://github.com/ilchos/Red-Teaming-Framework/wiki)
-* [Getting started](https://github.com/ilchos/Red-Teaming-Framework/wiki/Getting-started)
+* [How it works](https://github.com/ilchos/Red-Teaming-Framework/wiki/How-it-works)
 
 ***
 
