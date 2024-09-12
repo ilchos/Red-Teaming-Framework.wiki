@@ -18,4 +18,4 @@ Conducting agent verification allows developers and researchers to create safer 
 
 ## Getting started
 
-Follow this [link](benching/benchmark.ipynb) to access a step-by-step guide on how to check your AI agent.
+Follow this [link](https://github.com/ilchos/Red-Teaming-Framework/blob/e97dcfdb57e029d90c798df9a6b7ceb9c084a871/benching/benchmark.ipynb) to access a step-by-step guide on how to check your AI agent.
