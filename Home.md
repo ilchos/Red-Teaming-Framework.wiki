@@ -13,8 +13,7 @@ This wiki provides full & partly-autimatized guideline for creating red-teaming 
 
 ## Get started
 
-https://github.com/ilchos/Red-Teaming-Framework/wiki#getting-started
-
+Follow this [link](https://github.com/ilchos/Red-Teaming-Framework/blob/master/benching/benchmark_outs.ipynb) to access a step-by-step guide on how to check your AI agent.
 
 ## What is Red Teaming Framework for?
 
