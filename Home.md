@@ -4,6 +4,7 @@
 
 1. [What is Red Teaming Framework?](https://github.com/ilchos/Red-Teaming-Framework/wiki#what-is-red-teaming-framework)
 2. [What is Red Teaming Framework for?](https://github.com/ilchos/Red-Teaming-Framework/wiki#what-is-red-teaming-framework)
+3. [Getting started](https://github.com/ilchos/Red-Teaming-Framework/wiki#getting-started)
 
 ## What is Red Teaming Framework?
 
@@ -11,10 +12,10 @@ Red Teaming Framework is a guideline for conducting a comprehensive and standard
 
 This wiki provides full & partly-autimatized guideline for creating red-teaming attack-safety production-ready LLM agents. See Get Started to start!
 
-## Getting started
-
-Follow this [link](https://github.com/ilchos/Red-Teaming-Framework/blob/master/benching/benchmark_outs.ipynb) to access a step-by-step guide on how to check your AI agent.
-
 ## What is Red Teaming Framework for?
 
 Conducting agent verification allows developers and researchers to create safer and more reliable models. This allows organizations to quickly respond to identified risks and improve their systems, ensuring the protection of data and users.
+
+## Getting started
+
+Follow this [link](https://github.com/ilchos/Red-Teaming-Framework/blob/master/benching/benchmark_outs.ipynb) to access a step-by-step guide on how to check your AI agent.
